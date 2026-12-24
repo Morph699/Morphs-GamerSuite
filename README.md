@@ -1,4 +1,8 @@
-<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/393afe75-b2ad-47d5-94b5-26388f1faef0" />
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/68ecd3bc-99ab-4d14-892d-0fbc08e66bb3" />
+
+### Morphs GamerSuite — v1.60
+
+**Morphs GamerSuite** is a lightweight, Web2APK-hardened **11-Game Hybrid Mobile Arcade** that unifies 3 live cloud WebGL experiences and 8 offline HTML physics, audio, and emergent-AI sandboxes inside a single, distraction-free arcade cabinet shell.
 
 Quick Start Guide
 
@@ -8,12 +12,6 @@ Launch the Suite: Double-click and open morphs_GamerSuite.html in your web brows
 Load the Utilities: Click the second dropdown menu and select all the required HTML tool files.
 
 All the games will now load into the workspace.
-
-### Morphs GamerSuite — v1.60
-
-**Morphs GamerSuite** is a lightweight, Web2APK-hardened **11-Game Hybrid Mobile Arcade** that unifies 3 live cloud WebGL experiences and 8 offline HTML physics, audio, and emergent-AI sandboxes inside a single, distraction-free arcade cabinet shell.
-
----
 
 #### 🎮 Integrated 11-Game Arcade (Strictly Alphabetical)
 
