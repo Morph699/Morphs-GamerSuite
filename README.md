@@ -4,7 +4,7 @@ Quick Start Guide
 
 Extract the Archive: Extract all html files into a single folder on your device.
 
-Launch the Suite: Double-click and open morphs_GanerSuite.html in your web browser.
+Launch the Suite: Double-click and open morphs_GamerSuite.html in your web browser.
 Load the Utilities: Click the second dropdown menu and select all the required HTML tool files.
 
 All the games will now load into the workspace.
